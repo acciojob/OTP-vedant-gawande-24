@@ -1,16 +1,29 @@
+
 <!DOCTYPE html>
-
 <html>
-
 <head>
-	<link rel="stylesheet" href="styles.css">
+    <title>OTP Verification</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
 
+    <div class="container">
+        <h2 id="verification_heading">Verify Your Account</h2>
+
+        <p id="verification_subtext">
+            We emailed you a six digit code. Enter the code below to confirm your email address.
+        </p>
+
+        <div class="code-container">
+            <input type="text" class="code" id="code-1" maxlength="1" autofocus>
+            <input type="text" class="code" id="code-2" maxlength="1">
+            <input type="text" class="code" id="code-3" maxlength="1">
+            <input type="text" class="code" id="code-4" maxlength="1">
+            <input type="text" class="code" id="code-5" maxlength="1">
+            <input type="text" class="code" id="code-6" maxlength="1">
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
 </body>
-
 </html>
